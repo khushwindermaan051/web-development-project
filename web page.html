@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            flex-wrap: wrap;
+        }
+        th {
+            color: white;
+        }
+
+        #x1 {
+            color: white;
+        }
+
+        #y1 {
+            color: white;
+        }
+
+        #x2 {
+            color: black;
+        }
+
+        #x3 {
+            color: #E7A503;
+
+        }
+
+        #x4 {
+            color: white;
+            background-color: #E7A503;
+            width: 200;
+            padding: 25px;
+        }
+
+        #x5 {
+            color: #125875;
+        }
+
+        a:link {
+            text-decoration: none;
+        }
+
+        #x4:hover {
+            background-color: #125875;
+        }
+
+        #y3 {
+            background-color: #125875;
+            height: 170px;
+            width: 300px;
+            position: relative;
+            bottom: 230px;
+            left: 200px;
+            display: inline-block;
+            color: white;
+        }
+
+        #y2 {
+            background-color: #E7A503;
+            height: 170px;
+            width: 300px;
+            position: relative;
+            bottom: 230px;
+            left: 200px;
+            display: inline-block;
+            color: white;
+        }
+
+        .p1 {
+            position: relative;
+            top: 30px;
+            left: 30px;
+        }
+
+        .p2 {
+            position: relative;
+            bottom: 80px;
+            left: 150px;
+        }
+
+        #y3:hover {
+            background-color: #E7A503;
+        }
+
+        #s1 {
+            background-color: #125875;
+            height: 10px;
+        }
+
+        #s2 {
+            position: relative;
+            top: 30px;
+            color: #E7A503;
+        }
+
+        #s3 {
+            position: relative;
+            top: 10px;
+            left: 50px;
+        }
+
+        #s4 {
+            position: relative;
+            bottom: 40px;
+        }
+
+        #s5 {
+            position: relative;
+            bottom: 50px;
+        }
+
+        #s6 {
+            position: relative;
+            color: #E7A503;
+            top: 175px;
+            left: 30px;
+        }
+
+        #s7 {
+            position: relative;
+            color: #E7A503;
+            left: 1570px;
+            bottom: 110px;
+        }
+
+        .p4 {
+            background-color: #ebf3f9;
+            height: 50px;
+            width: 500px;
+            display: inline-block;
+            position: relative;
+            left: 130px;
+        }
+
+        #q1 {
+            height: 200px;
+        }
+
+        #q2 {
+            height: 250px;
+            top: 55px;
+        }
+
+        #q3 {
+            height: 220px;
+            position: relative;
+            top: 18px;
+        }
+
+        #q4 {
+            height: 150px;
+
+        }
+
+        .p4:hover {
+            background-color: white;
+        }
+
+        #q5 {
+            height: 200px;
+            top: 35px;
+        }
+
+        #q6 {
+            height: 250px;
+            top: 90px;
+        }
+
+        #q7 {
+            background-color: #125875;
+            color: white;
+            height: 50px;
+            width: 400px;
+            position: relative;
+            left: 650px;
+            top: 100px;
+            border-radius: 2px;
+        }
+
+        #q8 {
+            color: #E7A503;
+            position: relative;
+            left: 900px;
+            bottom: 150px;
+        }
+
+        #q9 {
+            background-color: #125875;
+            height: 170px;
+            position: relative;
+            top: 130px;
+            color: white;
+        }
+
+        .p5:hover {
+            color: #db616d;
+        }
+
+        .w1 {
+            display: inline-block;
+            position: relative;
+            top: 50px;
+            left: 300px;
+            color: white;
+            margin-right: 300px;
+        }
+
+        #w2 {
+            color: #E7A503;
+            position: relative;
+            top: 130px;
+            left: 700px;
+            height: 50px;
+        }
+        #w3 {
+            color: black;
+            position: relative;
+            left: 700px;
+            top: 90px;
+        }
+
+        #w4 {
+            position: relative;
+            left: 200px;
+            top: 200px;
+        }
+
+        #w5 {
+            position: relative;
+            left: 850px;
+            bottom: 200px;
+            color: #E7A503;
+        }
+
+        #w6 {
+            position: relative;
+            left: 850px;
+            bottom: 190px;
+        }
+
+        #w7 {
+            position: relative;
+            left: 850px;
+            bottom: 180px;
+            width: 600px;
+        }
+
+        #w8 {
+            position: relative;
+            left: 850px;
+            bottom: 100px;
+            background-color: #125875;
+            height: 40px;
+            width: 180px;
+            border-radius: 2px;
+            color: white;
+            padding-top: 20px;
+
+        }
+
+        #w8:hover {
+            background-color: #E7A503;
+        }
+
+        #u1 {
+            position: relative;
+            left: 200px;
+        }
+
+        #u2 {
+            position: relative;
+            left: 540px;
+            bottom: 600px;
+            height: 60px;
+            width: 220px;
+            border-radius: 5px;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(rgb(231, 165, 3) 94%, #125875 0 6%);
+        }
+
+        #u3 {
+            position: relative;
+            left: 900px;
+            bottom: 850px;
+            width: 500px;
+        }
+
+        #u4 {
+            position: relative;
+            left: 900px;
+            bottom: 750px;
+            width: 550px;
+        }
+
+        #u5 {
+            position: relative;
+            left: 900px;
+            bottom: 720px;
+            width: 550px;
+        }
+
+        #u6 {
+            position: relative;
+            background-color: #E7A503;
+            left: 880px;
+            bottom: 690px;
+            padding: 30px;
+            height: 1px;
+            width: 1px;
+            border-radius: 50px;
+            color: white;
+        }
+
+        #u7 {
+            position: relative;
+            left: 950px;
+            bottom: 760px;
+            width: 250px;
+        }
+
+        #u8 {
+            position: relative;
+            background-color: #E7A503;
+            left: 1230px;
+            bottom: 1120px;
+            padding: 30px;
+            height: 1px;
+            width: 1px;
+            border-radius: 50px;
+            color: white;
+        }
+
+        #u9 {
+            position: relative;
+            left: 1300px;
+            bottom: 1200px;
+            width: 240px;
+        }
+
+        #ks1 {
+            position: relative;
+            bottom: 1150px;
+           
+        }
+        .kss2{
+            background-image: url(an-img-03.png);
+            background-repeat: no-repeat;
+            background-position-y: 40%;
+        }
+
+        .w1:hover {
+            color: #E7A503;
+        }
+
+        #ks2 {
+            background-image: url(an-img-02.png);
+            position: relative;
+            height: 200px;
+            width: 618px;
+            bottom: 1150px;
+            left: 1050px;
+        }
+
+        #o1 {
+            background-color: #E7A503;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            width: 680px;
+            border-radius: 5px;
+            position: relative;
+            left: 200px;
+            top: 260px;
+        }
+
+        #o2 {
+            height: 45px;
+            width: 350px;
+            border-radius: 5px;
+            position: relative;
+            left: 200px;
+            top: 200px;
+        }
+
+        #o3 {
+            height: 45px;
+            width: 350px;
+            border-radius: 5px;
+            position: relative;
+            left: 215px;
+            top: 200px;
+        }
+
+        #o4 {
+            height: 45px;
+            width: 340px;
+            border-radius: 5px;
+            position: relative;
+            left: 200px;
+            top: 220px;
+        }
+
+        #o5 {
+            height: 45px;
+            width: 350px;
+            border-radius: 5px;
+            position: relative;
+            left: 230px;
+            top: 220px;
+        }
+
+        #o6 {
+            height: 45px;
+            width: 350px;
+            border-radius: 5px;
+            position: relative;
+            left: 200px;
+            top: 240px;
+        }
+
+        #o7 {
+            height: 45px;
+            width: 350px;
+            border-radius: 5px;
+            position: relative;
+            left: 220px;
+            top: 240px;
+        }
+
+        #o8 {
+            color: white;
+            text-align: left;
+            position: relative;
+            left: 200px;
+            top: 200px;
+        }
+
+        #o9 {
+            background-image: url(search-couse.jpg);
+            height: 650px;
+            background-size: cover;
+            position: relative;
+            bottom: 1000px;
+            background-repeat: no-repeat;
+
+        }
+
+        #o1:hover {
+            background-color: #125875;
+        }
+
+        #d1 {
+            color: #E7A503;
+            text-align: center;
+        }
+
+        #d2 {
+            text-align: center;
+        }
+
+        #d3 {
+            height: 770px;
+            width: 400px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+        }
+
+        #d4 {
+            width: 400px;
+            border-radius: 5px;
+        }
+
+        #d5 {
+            width: 385px;
+            position: relative;
+            bottom: 230px;
+            padding-left: 15px;
+        }
+
+        #d7:hover {
+            color: #E7A503;
+        }
+
+        #d6:hover {
+            color: black;
+        }
+
+        #d6 {
+            color: #E7A503;
+        }
+
+        #d8 {
+            position: relative;
+            left: 20px;
+            background-color: #E7A503;
+            padding: 5px;
+            text-align: center;
+            width: 100px;
+            color: white;
+            border-radius: 3px;
+            bottom: 400px;
+        }
+
+        #l1 {
+            display: inline-block;
+            margin: 10px;
+            position: relative;
+            left: 200px;
+        }
+
+        #dd8 {
+            position: relative;
+            left: 20px;
+            background-color: #E7A503;
+            padding: 5px;
+            text-align: center;
+            width: 100px;
+            color: white;
+            border-radius: 3px;
+            bottom: 410px;
+        }
+
+        #da8 {
+            position: relative;
+            left: 20px;
+            background-color: #E7A503;
+            padding: 5px;
+            text-align: center;
+            width: 100px;
+            color: white;
+            border-radius: 3px;
+            bottom: 285px;
+        }
+
+        #dd3 {
+            height: 650px;
+            width: 400px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            bottom: 120px;
+        }
+
+        #dd5 {
+            width: 385px;
+            position: relative;
+            bottom: 330px;
+            padding-left: 15px;
+        }
+
+        #ds3 {
+            height: 800px;
+            width: 400px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            bottom: 120px;
+        }
+
+        #ds8 {
+            position: relative;
+            left: 20px;
+            background-color: #E7A503;
+            padding: 5px;
+            width: 103px;
+            color: white;
+            border-radius: 3px;
+            bottom: 500px;
+        }
+
+        #ds5 {
+            width: 385px;
+            position: relative;
+            bottom: 270px;
+            padding-left: 15px;
+        }
+
+        #df8 {
+            position: relative;
+            left: 20px;
+            background-color: #E7A503;
+            padding: 5px;
+            width: 103px;
+            color: white;
+            border-radius: 3px;
+            bottom: 240px;
+        }
+
+        #df5 {
+            width: 385px;
+            position: relative;
+            bottom: 530px;
+            padding-left: 15px;
+        }
+
+        #df3 {
+            height: 600px;
+            width: 400px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            bottom: 300px;
+        }
+
+        #dss3 {
+            height: 400px;
+            width: 400px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            bottom: 520px;
+        }
+
+        #db5 {
+            width: 385px;
+            position: relative;
+            bottom: 570px;
+            padding-left: 2px;
+        }
+
+        #aa1 {
+            background-color: #125875;
+            height: 25px;
+            bottom: 20px;
+            padding: 7px;
+            position: relative;
+            left: 164px;
+        }
+
+        .fa-bolt-lightning {
+            font-size: 12px;
+        }
+
+        #aa2 {
+            background-color: #E7A503;
+            color: white;
+            height: 25px;
+            padding: 7px;
+            width: 150px;
+            position: relative;
+            top: 19px;
+        }
+
+        .fa-circle {
+            font-size: 14px;
+            position: relative;
+            right: 10px;
+        }
+
+        #nav {
+            height: 80px;
+            background: linear-gradient(60deg, rgb(231, 165, 3) 32%, #125875 0 100%);
+            color: white;
+
+        }
+
+
+        #nav1 {
+            position: relative;
+            left: 200px;
+            top: 30px;
+        }
+
+        #nav2 {
+            position: relative;
+            top: 2px;
+            left: 1020px;
+        }
+
+        #p24 {
+            position: relative;
+            bottom: 10px;
+            left: 45px;
+        }
+
+        #ma1 {
+            position: relative;
+            bottom: 65px;
+            left: 300px;
+        }
+
+        #ma2 {
+            position: relative;
+            bottom: 90px;
+            left: 350px;
+        }
+
+        #ma3 {
+            position: relative;
+            bottom: 95px;
+            left: 350px;
+        }
+
+        #logo {
+            position: relative;
+            left: 200px;
+            top: 30px;
+        }
+
+        #aaa1 {
+            position: relative;
+            left: 600px;
+            bottom: 45px;
+        }
+
+        #x2:hover {
+            color: #E7A503;
+        }
+
+        #search1 {
+            position: relative;
+            left: 1250px;
+            bottom: 40px;
+        }
+
+        #campus1 {
+            position: relative;
+            left: 1135px;
+            bottom: 10px;
+        }
+
+        #cc1 {
+
+            position: relative;
+            bottom: 13px;
+            right: 11px;
+        }
+
+        .fa-arrow-right {
+            position: relative;
+            top: 2px;
+        }
+
+        #bottom1 {
+            position: relative;
+            bottom: 900px;
+        }
+
+        #img1 {
+            background-image: url(au_tour-e1542016623632.jpg);
+            height: 550px;
+
+            position: relative;
+            bottom: 1000px;
+        }
+
+        #tour1 {
+            position: relative;
+            left: 200px;
+            top: 180px;
+            font-size: 450%;
+        }
+
+        #tour2 {
+            position: relative;
+            left: 200px;
+            top: 180px;
+            font-size: 450%;
+        }
+
+        #tour3 {
+            position: relative;
+            left: 200px;
+            top: 180px;
+            color: #ffffff;
+            width: 550px;
+        }
+
+        #tour4 {
+            position: relative;
+            left: 1300px;
+        }
+
+        #tour5 {
+            background-color: #E7A503;
+            height: 200px;
+            position: relative;
+            bottom: 1000px;
+        }
+
+        #pp1 {
+            color: #ffffff;
+            padding: 100PX;
+            font-size: 500%;
+            display: inline-block;
+            position: relative;
+            bottom: 50px;
+            left: 100px;
+        }
+
+        #pp2 {
+            color: #ffffff;
+            display: inline-block;
+            position: relative;
+            bottom: 20px;
+            right: 90px;
+        }
+
+        #pp3 {
+            color: #ffffff;
+            padding: 100PX;
+            font-size: 500%;
+            display: inline-block;
+            position: relative;
+            bottom: 50px;
+            left: 180px;
+        }
+
+        #ak1 {
+            color: #E7A503;
+            position: relative;
+            left: 200px;
+        }
+
+        #ak2 {
+            position: relative;
+            left: 200px;
+            font-size: 400%;
+        }
+
+        #ak3 {
+            height: 600px;
+            width: 450px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            left: 180px;
+            bottom: 100px;
+            background-color: #e1f0fb;
+            display: inline-block;
+            margin: 20px;
+        }
+
+        #mg1 {
+            width: 450px;
+            border-radius: 8px;
+
+        }
+
+        #ak4 {
+            font-size: 200%;
+            position: relative;
+            left: 10px;
+            width: 440px;
+        }
+
+        #ak4:hover {
+            color: #db616d;
+        }
+
+        #ak3:hover {
+            background-color: #ffffff;
+        }
+
+        #ak5 {
+            position: relative;
+            left: 10px;
+            width: 400px;
+            top: 20px;
+        }
+
+        #ak6 {
+            position: relative;
+            left: 10px;
+            top: 20px;
+            color: #E7A503;
+        }
+
+        #ak6:hover {
+            color: black;
+        }
+
+        #ak31 {
+            height: 600px;
+            width: 450px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            left: 180px;
+            bottom: 100px;
+            background-color: #e1f0fb;
+            display: inline-block;
+            margin: 20px;
+        }
+
+        #ak33 {
+            height: 720px;
+            width: 450px;
+            border: 0.01px solid rgb(207, 204, 204);
+            border-radius: 8px;
+            position: relative;
+            left: 180px;
+            top: 25px;
+            background-color: #e1f0fb;
+            display: inline-block;
+            margin: 20px;
+        }
+
+        #ps1 {
+            position: relative;
+            top: 50px;
+        }
+
+        #ps2 {
+            text-align: center;
+            font-size: 200%;
+            position: relative;
+            top: 80px;
+        }
+
+        #ps4 {
+            position: relative;
+            text-align: center;
+            top: 100px;
+        }
+
+        #ps3 {
+            width: 1300px;
+            position: relative;
+            left: 200px;
+            top: 120px;
+        }
+
+        #ps5 {
+            position: relative;
+            left: 800px;
+            top: 150px;
+            width: 100px;
+            border-radius: 100%;
+            background-size: cover;
+        }
+
+        #ps6 {
+            width: 1300px;
+            position: relative;
+            text-align: center;
+            left: 180px;
+            top: 150px;
+
+        }
+
+        #ps7 {
+            position: relative;
+            text-align: center;
+            top: 200px;
+        }
+
+        #ps8 {
+            width: 1300px;
+            position: relative;
+            left: 200px;
+            top: 200px;
+        }
+
+        #pss5 {
+            position: relative;
+            left: 800px;
+            top: 250px;
+            width: 100px;
+            border-radius: 100%;
+            background-size: cover;
+        }
+
+        #pss1 {
+            text-align: center;
+            position: relative;
+            top: 250px;
+            left: 10px;
+        }
+
+        #pss4 {
+            position: relative;
+            text-align: center;
+            top: 280px;
+            left: 10px;
+        }
+
+        #pss8 {
+            width: 1300px;
+            position: relative;
+            left: 200px;
+            top: 300px;
+        }
+
+        #psr5 {
+            position: relative;
+            left: 800px;
+            top: 350px;
+            width: 100px;
+            border-radius: 100%;
+            background-size: cover;
+        }
+
+        #psr1 {
+            text-align: center;
+            position: relative;
+            top: 350px;
+            left: 10px;
+        }
+
+        #kl1 {
+            height: 225px;
+            background-color: #125875;
+            position: relative;
+            top: 400px;
+        }
+
+        #kkl1 {
+            position: relative;
+            left: 200px;
+            top: 80px;
+        }
+
+        #kl2 {
+            color: #ffffff;
+            font-size: 280%;
+            position: relative;
+            left: 270px;
+            top: 240px;
+        }
+
+        #kl3 {
+            color: #ffffff;
+            position: relative;
+            left: 270px;
+            top: 240px;
+        }
+
+        a:link,
+        a:visited {
+            color: black;
+        }
+
+        #kll4 {
+            height: 65px;
+            width: 500px;
+            position: relative;
+            left: 900px;
+            top: 180px;
+            border-radius: 5px;
+
+        }
+
+        #kl5 {
+            position: relative;
+            left: 1225px;
+            height: 35px;
+            width: 175px;
+            top: 116px;
+            background-color: #125875;
+            color: #ffffff;
+            border-radius: 5px;
+            text-align: center;
+            padding-top: 25px;
+        }
+
+        #klp1 {
+            background-color: #eaf0f4;
+            display: inline-block;
+            height: 400px;
+            width: 300px;
+            position: relative;
+            left: 200px;
+            top: 300px;
+            margin: 10px;
+        }
+
+        #klp2 {
+            width: 300px;
+            position: relative;
+
+        }
+
+        #klp3 {
+            font-size: 130%;
+            position: relative;
+            top: 5px;
+            left: 25px;
+        }
+
+        #klp3:hover {
+            color: #E7A503;
+        }
+
+        #klp4 {
+            color: #db616d;
+            position: relative;
+            width: 220px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        #klpp3 {
+            font-size: 130%;
+            position: relative;
+            top: 5px;
+            right: 19px;
+        }
+
+        #klpp3:hover {
+            color: #E7A503;
+        }
+
+        #footer1 {
+            background-color: #125875;
+            height: 1000px;
+            position: relative;
+            top: 450px;
+        }
+
+        #foo1 {
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 180px;
+            top: 50px;
+        }
+
+        #foo2 {
+            color: #ffffff;
+            position: relative;
+            left: 200px;
+            margin: 25px;
+            width: 140px;
+        }
+
+        #foo3 {
+            color: #ffffff;
+            position: relative;
+            left: 200px;
+            margin: 25px;
+            width: 140px;
+        }
+
+        #phone1 {
+            background-color: #E7A503;
+            border-radius: 50px;
+            height: 50px;
+            width: 50px;
+            position: relative;
+            right: 55px;
+            top: 42px;
+        }
+
+        .fa-phone-flip {
+            position: relative;
+            left: 15px;
+            top: 18px;
+        }
+        .fa-envelope{
+            position: relative;
+            left: 15px;
+            top: 18px;
+        }
+        .fa-location-dot {
+            position: relative;
+            left: 15px;
+            top: 18px;
+        }
+        .fa-whatsapp{
+            position: relative;
+            left: 15px;
+            top: 18px;
+        }
+        #foo11{
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 675px;
+            top: 2760px;
+        }
+        #foo33{
+            color: #fffdfd;
+            position: relative;
+            left: 630px;
+            margin: 50px;
+            width: 200px;
+            top: 2740px;
+        }
+        #foo12{
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 925px;
+            top: 2010px;
+        }
+        #foo34{
+            color: #ffffff;
+            position: relative;
+            left: 900px;
+            margin: 30px;
+            width: 200px;
+            top: 2000px;
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        #foo13{
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 925px;
+            top: 2000px;
+        }
+        #foo35{
+            color: #ffffff;
+            position: relative;
+            left: 900px;
+            margin: 30px;
+            width: 200px;
+            top: 2000px;
+        }
+        #foo14{
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 1200px;
+            top: 1095px;
+        }
+        #foo36{
+            color: #ffffff;
+            position: relative;
+            left: 1175px;
+            margin: 30px;
+            top: 1095px;
+        }
+        #foo15{
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 1200px;
+            top: 1095px;
+        }
+        #foo37{
+            color: #ffffff;
+            position: relative;
+            left: 1175px;
+            margin: 30px;
+            top: 1095px;
+        }
+        #foo16{
+            color: #ffffff;
+            font-size: 200%;
+            position: relative;
+            left: 1200px;
+            top: 1095px;
+        }
+        #foo38{
+            color: #ffffff;
+            position: relative;
+            left: 1175px;
+            margin: 30px;
+            top: 1095px;
+        }
+        #foo33:hover{
+            color: #E7A503;
+        }
+        #foo34:hover{
+            color: #E7A503;
+        }
+        #foo35:hover{
+            color: #E7A503;
+        }
+        #foo36:hover{
+            color: #E7A503;
+        }
+        #foo37:hover{
+            color: #E7A503;
+        }
+        #foo38:hover{
+            color: #E7A503;
+        }
+        #last1{
+            background-color: #E7A503;
+            height: 100px;
+            position: relative;
+            top: 1095px;
+        }
+        #last2{
+            padding-top: 20px;
+            position: relative;
+            left: 180px;
+        }
+        #last3{
+            position: relative;
+            left: 1200px;
+            bottom: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="nav">
+        <div id="nav1">Follow Us:- &nbsp;&nbsp;
+            <a href="https://www.facebook.com/AkalUniversity/">
+                <i class="fa-brands fa-facebook-f" style="color: #ffffff;"></i>
+            </a>&nbsp;&nbsp;&nbsp;
+            <a href="https://twitter.com/UniversityAkal">
+                <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+            </a>&nbsp;&nbsp;&nbsp;
+            <a href="https://www.youtube.com/akaluniversityts">
+                <i class="fa-brands fa-youtube" style="color: #ffffff;"></i>
+            </a>&nbsp;&nbsp;&nbsp;
+            <a href="https://www.instagram.com/akaluniversity/">
+                <i class="fa-brands fa-instagram" style="color: #ffffff;"></i>
+            </a>
+        </div>
+        <div id="nav2">
+            <img src="phone-call.png" height="35" align="center">&nbsp;&nbsp;&nbsp;Call
+            now! <div id="p24">
+                <font size="+2"> <b>24x7:1800-2020-100</b> </font>
+            </div><img id="ma1" src="mailing.png" height="35" align="center">
+            <div id="ma2"> Email Now </div>
+            <div id="ma3">
+                <font size="+2"><a id="x1" href="info@auts.ac.in">info@auts.ac.in</a></font>
+            </div>
+        </div>
+    </div>
+    <div id="logo"> <img src="7.png" height="65"></div>
+    <div id="aaa1"><b> <a id="x2" href="https://auts.ac.in/#">About Us</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="x2"
+                href="https://auts.ac.in/academics/">Academics</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="x2"
+                href="https://auts.ac.in/apply-to-akal-university/">Admission</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="x2"
+                href="https://auts.ac.in/facilities/">Facilities</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="x2"
+                href="https://auts.ac.in/#">Journals</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a
+                id="x2" href="https://auts.ac.in/downloads/">Download</b></div></a>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div id="search1"> <a href="https://auts.ac.in/#">
+            <img src="search-outline.svg" height="20"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a id="x4" href="https://auts.ac.in/au-online-registration/">Admission Open </a>
+    </div>
+    <div id="campus1"><a id="x2" href="https://auts.ac.in/campus-life/"><b>Campus life</b></a></div>
+    <div id="aa2">
+        <font size="+1"> &nbsp;&nbsp;<i class="fa-solid fa-bolt-lightning"></i>&nbsp;&nbsp;Announcements</font>
+    </div>
+    <div id="aa1">
+        <font size="+1"> &nbsp;&nbsp;&nbsp;&nbsp;<a id="x1"
+                href="https://auts.ac.in/announcement/result-phd-admission-test-2024/">Result- Ph.D Admission Test
+                2024</a>&nbsp;&nbsp;&nbsp;<a id="x1"
+                href="https://auts.ac.in/announcement/phd-admission-notice-2024-25/"> &nbsp;&nbsp;<i
+                    class="fa-solid fa-circle"></i>&nbsp;&nbsp;&nbsp;PhD Admission
+                Notice 2024-25(Revised)&nbsp;&nbsp;</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="x1"
+                href="https://auts.ac.in/announcement/upsc-civil-services-project-2024-list-of-selected-candidates/">
+                <i class="fa-solid fa-circle"></i>&nbsp;&nbsp;&nbsp;UPSC Civil Services Project 2024: List of Selected
+                Candidates</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="x1"
+                href="https://auts.ac.in/announcement/upsc-cse-2024-summer-camp/"><i
+                    class="fa-solid fa-circle"></i>&nbsp;&nbsp;&nbsp;UPSC-CSE 2024
+                Summer Camp</a> </font>
+    </div>
+    <div><video src="8.mp4" autoplay loop muted="muted" width="100%"></video>
+        <font size="+2"><b>
+                <a href="https://auts.ac.in/our-achievers/">
+                    <div id="y3"><img class="p1" src="11.png">
+                </a>
+                <div class="p2">Our <div>Achivers</div>
+                </div>
+    </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div id="y2"><img class="p1" src="11.png">
+        <div class="p2">Akal<div> Faculty</div>
+        </div>
+    </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://auts.ac.in/eminent-visitors/">
+        <div id="y3"><img class="p1" src="11.png">
+    </a>
+    <div class="p2">Eminent <div>visitors</div>
+    </div>
+    </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div id="y2"><img class="p1" src="11.png">
+        <div class="p2">Free UPSC <div>Coaching</div>
+        </div>
+    </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></font>
+    </div>
+    <div id="q8">
+        <font size="+2"><b><i class="fa-solid fa-graduation-cap" style="color: #E7A503"></i>About Our University</b>
+        </font>
+    </div>
+    <img id="u1" src="13.png">
+    <div id="u2">
+        <font size="+10"><b>8+</b></font>years of experience
+    </div>
+    <div id="u3">
+        <font size="+10"><b>A Few Words About the University</b></font>
+    </div>
+    <div id="u4">From here… great scholars will spread the divine message of Sri Guru Granth Sahib among the people in
+        the entire world in their respective languages resulting in universal peace and brotherhood:</div>
+
+    <div id="u5"> Three centuries ago, the tenth Master, Guru Gobind Singh Ji stayed at Talwandi Sabo, finalized the
+        compilation
+        of Guru Granth Sahib Ji and prophesied that this place will manifest as Guru Ki Kashi-a great Centre of teaching
+        and learning from where will emerge great scholars of Sikhism.</div>
+    <div id="u6">
+        <font size="+2"><b id="cc1">01</b></font>
+    </div>
+    <div id="u7">
+        <h1>Unique at AU</h1>
+    </div>
+    <div id="u7">Our endeavour at Akal University is to help the students to discriminate between the valuable and the
+        superficial in life.</div>
+    <div id="u6">
+        <font size="+2"><b id="cc1">03</b></font>
+    </div>
+    <div id="u7">
+        <h1>Scientific Events</h1>
+    </div>
+    <div id="u7">The scientific events that shaped the decade. The microbes inside you, the edges of the known universe,
+        and all the amazing stuff in between.</div>
+    <div id="u8">
+        <font size="+2"><b id="cc1">02</b></font>
+    </div>
+    <div id="u9">
+        <h1>Akal Alumni</h1>
+    </div>
+    <div id="u9">Since 2015 more than 700 students have graduated from Akal University and many of them are pursuing
+        careers in the social sector.</div>
+    <div id="u8">
+        <font size="+2"><b id="cc1">04</b></font>
+    </div>
+    <div id="u9">
+        <h1>Societies & Clubs</h1>
+    </div>
+    <div id="u9">Clubs and societies are possibly one of the single most important aspects of student life.</div>
+    <div id="ks2"></div>
+
+    <div id="ks1">
+        <div id="s1"></div>
+        <div id="s2" align="center">
+            <font size="+2"><b>Memorandum Of Understanding</b></font>
+        </div>
+        <div id="s6">
+            <font size="+5"><b>
+                    << /b>
+            </font>
+        </div>
+    </div>
+    <div id="ks1" class="kss2">
+        <div id="s3"><img height="190" src="bmcc-logo.jpg">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <img height="210px" src="vcu-logo.jpg">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <img id="s4" height="115px" src="ndli-logo.jpg">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <img id="s5" height="90px" src="greensboro-logo-192.png">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <img height="200px" src="ku-kashmir-university-logo.jpg">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<div id="s7">
+                <font size="+4"><b>></b></font>
+            </div>
+        </div>
+        <div id="s1"></div>
+        <h1>
+            <font size="+10px"><b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Important Announcements</b>
+            </font>
+        </h1>
+        <div class="p4" id="q1">
+            <h1 class="p5">&nbsp;&nbsp;&nbsp;Result- Ph.D Admission Test 2024</h1>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Result –
+            Ph.D Entrance Admission Test 2024 Please click to view : &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Result Notification
+            for
+            Admission to Ph.D Programme October 2024 &nbsp;&nbsp;&nbsp;&nbsp;Read More<i
+                class="fa-solid fa-arrow-right fa-xs" style="color: #0b0b0b;"></i>
+        </div>
+        <div class="p4" id="q2">
+            <h1 class="p5">PhD Admission Notice 2024-25(Revised)</h1>PhD Admission Notice 2024-25 Notification PhD
+            admission
+            2024-25 Revised Application form PhD 2024-25 Important Instructions Ph.D Entrance Test 2024-25 Syllabus Ph.D
+            Entrance Test 2024-25 UGC Guidelines Read More<i class="fa-solid fa-arrow-right fa-xs"
+                style="color: #0b0b0b;"></i>
+        </div>
+        <div class="p4" id="q3">
+            <h1 class="p5">UPSC Civil Services Project 2024: List of Selected Candidates</h1>UPSC Civil Services Project
+            2024: List of Selected Candidates Please Click to View the >> List of Selected Candidates Read More <i
+                class="fa-solid fa-arrow-right fa-xs" style="color: #0b0b0b;"></i>
+        </div>
+        <div class="p4" id="q4">
+            <h1 class="p5">UPSC-CSE 2024 Summer Camp</h1>Read More<i class="fa-solid fa-arrow-right fa-xs"
+                style="color: #0b0b0b;"></i>
+        </div>
+        <div class="p4" id="q5">
+            <h1 class="p5">Akal Summer Camp (Basic Computer Course)-2024</h1>Read More<i
+                class="fa-solid fa-arrow-right fa-xs" style="color: #0b0b0b;"></i>
+        </div>
+        <div class="p4" id="q6">
+            <h1 class="p5">Alumni Meet And Convocation 2024</h1>General Instructions for Participants 3rd Alumni Meet–
+            May
+            20, 20243rd Convocation – May 21, 2024 Participants for Convocation need to register online themselves with
+            the
+            Google form(Link also available on Website) by May 20, 2024. The registration fee is Rs. 1000/-
+            (nonrefundable)
+            for Convocation and Alumni meet combined which should be paid by thedegree recipients […] Read More<i
+                class="fa-solid fa-arrow-right fa-xs" style="color: #0b0b0b;"></i>
+        </div>
+        <div id="q7">
+            <h1>&nbsp;<i class="fa-solid fa-graduation-cap" style="color: #ffffff"></i>View All Announcements</h1>
+        </div>
+        <div id="q9">
+            <font size="+10"><b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quick links</b></font>
+        </div>
+        <div class="w1">◉ Faculty Achievements</div>
+        <div class="w1">◉ List Of Conferences</div>
+        <div class="w1">◉ Grievances and Redressal Cell</div>
+        <div class="w1">◉ Avail Free Coaching</div>
+        <div class="w1">&nbsp; &nbsp;◉ Scholerships</div>
+        <div class="w1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;◉ How to Apply for
+            Admission
+        </div>
+        <div id="w2">
+            <font size="+2"><i class="fa-solid fa-graduation-cap" style="color: #E7A503"></i> <b>Activities @ Akal
+                    University</b></font>
+        </div>
+        <h1 id="w3">
+            <font size="+10"><b>Campus Buzz</b></font>
+        </h1>
+        <img id="w4" src="about_img.png">
+        <div id="w5">
+            <font size="+2"> <b>Session 2024-25 registrations are now open</b></font>
+        </div>
+        <div id="w6">
+            <font size="+10"><b>Apply for Admission</b></font>
+        </div>
+        <div id="w7">Unlike most of the educational entities having commercialized the higher education by operating
+            like
+            business ventures, the Akal University has mandated to uphold the basic principles of higher education</div>
+        <div id="w8">&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;Apply Now<i
+                class="fa-solid fa-arrow-right fa-xs" style="color: #ffffff;"></i></div>
+    </div>
+    <form>
+        <div id="o9">
+            <h1 id="o8">Search For Courses</h1>
+            <label for="o2"></label>
+            <input type="text" name="keyword" id="o2" placeholder="keyword">
+            <label></label>
+            <select id="o3">
+                <option>Department</option>
+                <option>Botany</option>
+                <option>Chemistry</option>
+                <option>Commerce</option>
+                <option>Computer Science</option>
+                <option>Computer Science & Engineering</option>
+                <option>Economics</option>
+                <option>Education</option>
+                <option>Mathematics</option>
+                <option>Physics</option>
+                <option>Psychology</option>
+                <option>Punjabi</option>
+                <option>Sri guru granth sahib studies</option>
+                <option>Zoology</option>
+            </select><br>
+            <select id="o4">
+                <option>instructor</option>
+                <option>Dr.Sukhjeet Singh Dhindsa</option>
+            </select>
+            <select id="o5">
+                <option>level</option>
+                <option>Graduate</option>
+                <option>under-Graduate</option>
+                <option>post-Graduate</option>
+            </select><br>
+            <select id="o6">
+                <option>semester</option>
+                <option>Even</option>
+                <option>Odd</option>
+            </select>
+            <select id="o7">
+                <option>credit</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+            </select><br>
+            <a href="https://auts.ac.in/academics/">
+                <div id="o1">Search courses Here<i class="fa-solid fa-arrow-right fa-xs" style="color: #ffffff;"></i>
+                </div>
+            </a>
+        </div>
+    </form>
+    <div id="bottom1">
+        <div id="d1"><i class="fa-solid fa-graduation-cap" style="color: #E7A503"></i> <b>Stay Connected</b></div>
+        <div id="d2">
+            <font size="+10"><b>Success Stories</b></font>
+        </div>
+        <div id="l1">
+            <div id="d3"><img id="d4" src="rajveer-kaur-auts-new-1-1-226x240.jpg">
+                <div id="d8"> <i class="fa-regular fa-calendar-days"></i>&nbsp;14 Oct 2024</div>
+                <div id="d7">
+                    <font size="+2"><b> &nbsp;&nbsp;Rajveer Kaur’s Inspiring Journey: &nbsp;&nbsp;From Rural Roots
+                            to
+                            Cracking
+                            CDS &nbsp;&nbsp;and CTET Exams</b></font>
+                </div>
+            </div>
+            <div id="d5">Rajveer Kaur, a
+                student of B.A. B.Ed at Akal University, Talwandi Sabo, has achieved a remarkable feat by
+                successfully
+                clearing two prestigious exams—the Combined Defense Services (CDS) Examination and the Central
+                Teacher
+                Eligibility Test (CTET). Coming from a humble, rural background, her story is a shining example of
+                how
+                perseverance, hard work, and quality education […]<div id="d6">Read More<i
+                        class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+            </div>
+        </div>
+        <div id="l1">
+            <div id="d3"><img id="d4" src="IMG-20240930-WA0005-221x240.jpg">
+                <div id="dd8"> <i class="fa-regular fa-calendar-days"></i>&nbsp;08 Oct 2024</div>
+                <div id="d7">
+                    <font size="+2"><b> &nbsp;&nbsp;&nbsp;Celebrating the Incredible&nbsp;&nbsp;&nbsp;
+                            &nbsp;&nbsp;&nbsp;Achievement of Rural Girl</b></font>
+                </div>
+            </div>
+            <div id="d5">Ms. Deedarpreet Kaur, pursuing her masters in the Department of English Studies at Akal
+                University, recently cracked two prestigious examinations: Employment Provident Fund Organization
+                Personal Assistant (EPFO PA) 2024 and the Combined Defense Services (CDS) written examination.
+                Humble
+                Beginnings She has 3 sisters and 1 brother; her father could not afford the education of the […]<div
+                    id="d6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+            </div>
+        </div>
+        <div id="l1">
+            <div id="dd3"><img id="d4" src="meetho-devi-3-309x240.jpeg">
+                <div id="da8"> <i class="fa-regular fa-calendar-days"></i>&nbsp;01 Oct 2024</div>
+                <div id="d7">
+                    <font size="+2"><b>&nbsp;&nbsp;&nbsp;Overcoming Adversity and &nbsp;&nbsp;&nbsp;Achieving
+                            Success -Mitho Devi’s &nbsp;&nbsp;&nbsp;story</b></font>
+                </div>
+            </div>
+            <div id="dd5">We are deeply moved to share the inspiring journey of a remarkable student, Mitho Devi,
+                who
+                embodies resilience and determination. Family Background – humble beginnings From her very
+                childhood,
+                Mitho Devi faced numerous challenges. She comes from from a humble family background; her father
+                manages
+                a small landholding, and her mother stitches clothes to make […]<div id="d6">Read More<i
+                        class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+            </div>
+        </div>
+        <div id="l1">
+            <div id="ds3"><img id="d4" src="IMG-20240223-WA0054-181x240.jpg">
+                <div id="ds8"> <i class="fa-regular fa-calendar-days"></i>&nbsp;20 Aug 2024</div>
+                <div id="d7">
+                    <font size="+2"><b> &nbsp;&nbsp;From MBA to Data Analyst: &nbsp;&nbsp;Farmer’s Daughter Journey
+                            of Hard &nbsp;&nbsp;Work and
+                            Resilience</b></font>
+                </div>
+            </div>
+            <div id="ds5">Meet Khushdeep Kaur, our MBA graduate daughter of Gurlal Singh and Rajpal Kaur, who is
+                making
+                her parents proud. She comes from a humble background; her father is a farmer, and her mother is a
+                housewife. She became a Data Analyst with her hard work at a UK-based company, BJS Home Delivery,
+                which
+                has an […]<div id="d6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i>
+                </div>
+            </div>
+        </div>
+        <div id="l1">
+            <div id="df3"><img id="d4" src="IMG-20240720-WA0011-320x213.jpg">
+                <div id="df8"> <i class="fa-regular fa-calendar-days"></i>&nbsp;17 Aug 2024</div>
+                <div id="d7">
+                    <font size="+2"><b> &nbsp;&nbsp;July 2024 TMTW: A Month of &nbsp;&nbsp;Milestones and
+                            Achievements</b></font>
+                </div>
+            </div>
+            <div id="df5">Commitment is what transforms a promise into reality. – Abraham Lincoln Every month, we
+                achieve
+                breakthroughs in academics, research, and innovation. Highlights of July demonstrate our
+                university’s
+                perseverance, dedication, and commitment to excellence. It was featured with the beginning of our
+                Super
+                30 batch and the phenomenal success of faculty and students. UPSC Super 30 […]<div id="d6">Read
+                    More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i>
+                </div>
+            </div>
+        </div>
+        <div id="l1">
+            <div id="dss3">
+                <div id="d7">
+                    <font size="+2"><b> &nbsp;&nbsp;Celebrating a new milestone in &nbsp;&nbsp;Rasleen’s journey – A
+                            Remarkable
+                            &nbsp;&nbsp;Scholarship Achievement</b></font>
+                </div>
+            </div>
+            <div id="d5">
+                <div id="db5"> Not so long ago, we were proud to share the remarkable journey of our alumna, Rasleen
+                    Kaur.
+                    Once again, we are thrilled to share her achievements as she courses on her journey to greater
+                    heights.
+                    A substantial scholarship opportunity Rasleen is now set to pursue a PhD in Information Science
+                    at
+                    Florida State University. This […]<div id="d6">Read More<i class="fa-solid fa-arrow-right fa-xs"
+                            style="color: #e7a503;"></i></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="img1"><b id="tour1" style="color: #ffffff;">Video Tour in</b>
+        <div id="tour2"><b style="color: #E7A503;">Akal University</b> </div>
+        <div id="tour3">Take a tour in Akal University and you will find the best university in the state. The video
+            will take you to every places in this university.</div> <a
+            href="https://www.youtube.com/watch?v=rxQMD8ZH4l8"><img id="tour4" src="play-button.png"></a>
+
+    </div>
+    <div id="tour5">
+        <div id="pp1">0</div><b id="pp2">&nbsp;&nbsp;&nbsp;&nbsp;STUDENT AT AU</b>
+        <div id="pp1">0</div><b id="pp2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ALUMNI</b>
+        <div id="pp3">0</div><b id="pp2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HIGHLY QUALIFIED TEACHERS​</b>
+        <div id="pp1">0</div><B id="pp2">&nbsp;&nbsp;STARTED FROM​</B>
+        <div id="ak1"> <i class="fa-solid fa-graduation-cap" style="color: #E7A503"></i>Latest Info For You</div>
+        <div id="ak2">Press Release</div>
+        <div id="ppp1">
+            <div id="ak3"><a href="https://blog.auts.ac.in/exploring-the-metaverse-alumni-workshop-at-akal-university/">
+                    <img id="mg1" src="card1.png">
+                    <div id="ak4">Exploring the Metaverse: Alumni Workshop at Akal University</div>
+                    <div id="ak5">Akal University Hosts Insightful Workshop on the Metaverse On October 11, 2024, the
+                        Department
+                        of Computer Science and Engineering (CSE) at Akal University, Talwandi Sabo, held an exciting
+                        Alumni
+                        Interaction cum Workshop on one of the hottest tech trends today—the Metaverse. Led by Sachin
+                        Pandey, a
+                        distinguished alumnus and Metaverse Developer at Digital Labs, UK, […]</div>
+                    <div id="ak6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+                </a>
+            </div>
+            <div id="ak31"><a
+                    href="https://blog.auts.ac.in/aiding-the-humanity-with-the-incredible-participation-in-red-ribbon-club/">
+                    <img id="mg1" src="card2.png">
+                    <div id="ak4">Aiding Humanity with the Significant Participation in Red Ribbon Club</div>
+                    <div id="ak5">Since the inception of Akal University’s Red Ribbon Club in 2016 it has been raising
+                        hopes
+                        for
+                        millions of people as it is running various awareness campaigns, saving lives by donating blood,
+                        and
+                        approaching the construction of a healthier society. Red Ribbon Club is an initiative of the
+                        Government
+                        of India through which educational institutes […]</div>
+                    <div id="ak6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+                </a>
+            </div>
+            <div id="ak33"><a
+                    href="https://blog.auts.ac.in/crafting-the-memorable-experiences-at-the-international-conference-icmvse-2024/">
+                    <img id="mg1" src="card3.png">
+                    <div id="ak4">Crafting the Memorable Experiences at the International Conference on Mapping Violence
+                        and
+                        Social Exclusion in Urban Narratives (ICMVSE-2024)</div>
+                    <div id="ak5">Objectives of ICMVSE-2024 The conference was held on 22-23 February 2024, aiming to
+                        expose
+                        the
+                        hidden realities of urban space and discover the impacts of marginalization faced by
+                        underprivileged
+                        sections of the cityscape. At the conference, esteemed experts, scholars, and research
+                        enthusiasts
+                        shared their perspectives. The mingling of various thoughts, ideas, and dialogue exchange has
+                        […]
+                    </div>
+                    <div id="ak6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+                </a>
+            </div>
+            <div id="ak31"><a
+                    href="https://blog.auts.ac.in/creating-and-publishing-digital-content-for-impact-using-seo-techniques-for-universities-a-two-day-workshop-and-masterclass/">
+                    <img id="mg1" src="card4.png">
+                    <div id="ak4">“Creating and Publishing Digital Content for Impact using SEO Techniques, for
+                        Universities”- a
+                        Two day Workshop and MasterClass</div>
+                    <div id="ak5">Two day Workshop and MasterClass -“Creating and Publishing Digital Content for Impact
+                        using
+                        SEO Techniques, for Universities”</div>
+                    <div id="ak6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+                </a>
+            </div>
+            <div id="ak33"><a
+                    href="https://blog.auts.ac.in/akal-herbal-greens-promoting-herbal-gardens-in-residential-and-industrial-space/">
+                    <img id="mg1" src="card5.png">
+                    <div id="ak4">Project Akal Herbal Greens: Promoting Herbal Gardens in Residential and Industrial
+                        Space
+                    </div>
+                    <div id="ak5">With an aim to promote a healthy lifestyle and encourage sustainable practices, Akal
+                        University has initiated a new project called Akal Herbal Greens. The project focuses on
+                        creating
+                        small
+                        herbal gardens in residential and industrial spaces, thus promoting the use of natural and
+                        organic
+                        products. The project’s salient features include: The benefits of Akal Herbal […]</div>
+                    <div id="ak6">Read More<i class="fa-solid fa-arrow-right fa-xs" style="color: #e7a503;"></i></div>
+                </a>
+            </div>
+        </div>
+        <div id="ps1" align="center" style="color: #E7A503;"> <i class="fa-solid fa-graduation-cap"
+                style="color: #E7A503"></i>Testimonial</div>
+        <div id="ps2">What Our Students Say</div>
+        <div id="ps4"> <img src="qt-icon.png"></div>
+        <div id="ps3">In this highly competitive world, students often feel left out and out of track because of a lack
+            of guidance and resources. And thus do the universities, which are now essential for supporting students in
+            several ways. To address these points, Akal University took an innovative measure and established the Center
+            for Competitive Examination. The […]</div>
+        <div><img id="ps5" src="pp1.jpg"></div>
+        <div id="ps6"><b>Akal University’s Center for Competitive Examination is Giving Wings to Fly High!</b></div>
+        <div id="ps7"> <img src="qt-icon.png"></div>
+        <div id="ps8">My experience at Akal University is outstanding. I checked out many universities However, the
+            other universities only offered specializations in Marketing, Finance, and Human Resources,
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and
+            the fees were also relatively high. On the other hand, Akal University offers an MBA specializing in
+            Business Analytics,</div>
+        <div><img id="pss5" src="pp2.jpg"></div>
+        <div id="pss1">Rasleen Kaur</div>
+        <div id="pss4"> <img src="qt-icon.png"></div>
+        <div id="pss8">After completing my Grade 12th, I was looking for an institution that was highly equipped with
+            the instruction of Physics, and that is when I stumbled upon Akal University. Akal University
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is
+            highly equipped with advanced labs and faculty with outstanding credentials.</div>
+        <div><img id="psr5" src="pp3.png"></div>
+        <div id="psr1">Harjaganjot Kaur</div>
+        <div id="kl1"><img id="kkl1" src="send-mail.png"></div>
+        <div id="kl2">Subscribe for Newsletter</div>
+        <div id="kl3">Manage Your Business With Our Software</div>
+        <form>
+            <div id="kl4">
+                <label for="kll4"></label>
+                <input type="text" name="Email Address" id="kll4" placeholder="Email Address...">
+                <div id="kl5">Subscribe Now</div>
+            </div>
+        </form>
+        <div id="klp1"><img id="klp2" src="RK-Kholli2-300x200.jpg">
+            <div id="klp3"><a id="klp3" href="https://www.youtube.com/watch?v=ma3F_3sknaY&t=3711s">Prof. R.k. Kohli</a>
+            </div>
+            <div id="klp4">(FNA, FASc, FNASc, FNAAS)
+                Former Vice-Chancellor
+                Central University of Punjab</div>
+        </div>
+        <div id="klp1"><img id="klp2" src="gjv-parsad.jpg">
+            <div id="klp3"><a id="klp3" href="https://www.youtube.com/watch?v=M1O_61CbKwM&t=111s">Prof. G.J.V.Parsad</a>
+            </div>
+            <div id="klp4">Former Director, JNIAS
+                Jawaharlal Nehru University
+                New Delhi</div>
+        </div>
+        <div id="klp1"><img id="klp2" src="harpal-singh-pannu.jpg">
+            <div id="klp3"><a id="klpp3" href="https://www.youtube.com/watch?v=BQG-hZx2LAs&t=123s">Prof.Harpal Singh
+                    Pannu</a></div>
+            <div id="klp4">Chair Professor
+                Guru Gobind Singh Chair
+                Central University of Punjab</div>
+        </div>
+        <div id="klp1"><img id="klp2" src="kk-basin.jpg">
+            <div id="klp3"><a id="klp3" href="https://youtu.be/OcPt_xQ-O9Y">Prof. K.K. Basin</a></div>
+            <div id="klp4">(FNASc, FPASc)
+                Former, Dean Faculty of Science
+                Panjab University</div>
+        </div>
+        <div id="footer1">
+            <div id="foo1">Admission Helpline</div>
+            <div id="foo2">
+                <div id="phone1"><i class="fa-solid fa-phone-flip" style="color: #fafafa;"></i></div><a
+                    href="tel:+91-7087775533" style="color: white;">+91-7087775533</a>
+           +91-7087775544</div>
+            <div id="foo2"><div id="phone1"><i class="fa-solid fa-phone-flip" style="color: #fafafa;"></i></div><a
+            href="tel:+91-7087775533" style="color: white;">+91-7087775566 
+            +91-7009248700</div>
+            <div id="foo2"><div id="phone1"><i class="fa-solid fa-phone-flip" style="color: #fafafa;"></i></div><a
+            href="tel:+91-7087775533" style="color: white;">+91-8194801454 
+            1800-2020-100</div>
+            <div id="foo2"><div id="phone1"><i class="fa-brands fa-whatsapp" style="color: #ffffff;"></i></div><a
+            href="tel:+91-7087775533" style="color: white;">+91-8283922577</div>
+            <div id="foo2"><div id="phone1"><i class="fa-regular fa-envelope" style="color: #ffffff;"></i></div><a
+            href="tel:+91-7087775533" style="color: white;">admission@auts.ac.in</div>
+        </div>
+        <div id="foo1">General queries</div>
+        <div id="foo3"><div id="phone1"><i class="fa-solid fa-phone-flip" style="color: #fafafa;"></i></div><a
+        href="tel:+91-7087775533" style="color: white;">+91-8194801454 
+        +91-8283922577</div>
+        <div id="foo3"><div id="phone1"><i class="fa-regular fa-envelope" style="color: #ffffff;"></i></div><a
+        href="tel:+91-7087775533" style="color: white;">info@auts.ac.in</div>
+        <div id="foo3"><div id="phone1"><i class="fa-solid fa-location-dot" style="color: #ffffff;"></i></div><a
+        href="tel:+91-7087775533" style="color: white;">Raman Road,Talwandi Sabo,Bathinda(Punjab),India-151302</div>
+        
+    </div> 
+
+        <div id="foo11">Committees</div>
+        <div id="foo33">Central Anti_Ragging Comitte</div>
+        <div id="foo33">Central Gender Sensitisation ASH Committee</div>
+        <div id="foo33">Central Discipline Committee</div>
+        <div id="foo33">Central Grievance Redressal Committee (Students)</div>
+        <div id="foo33">Central Grievance Redressal Committee (Employees)</div>
+        <div id="foo33">Right to Information</div>
+        <div id="foo33">Grievances and Redressal Cell</div>
+        <div id="foo33">Women Cell</div>
+
+        <div id="foo12">Visit Here</div>
+        <div id="foo34">National Education Policy</div>
+        <div id="foo34">Free UPSC Coaching</div>
+        <div id="foo34">Akal Alumni Association</div>
+        <div id="foo34">Training & Placement Cell</div>
+        <div id="foo34">Akal Business School</div>
+        <div id="foo34">AU Scholarships</div>
+        <div id="foo34">Clubs and Societies</div>
+        <div id="foo34">Achievers</div>
+        <div id="foo34">Eminent visitors</div>
+        
+        <div id="foo13">Departments</div>
+        <div id="foo35">Research</div>
+        <div id="foo35">Alumni Association</div>
+        <div id="foo35">NCC</div>
+        <div id="foo35">NSS</div>
+        <div id="foo35">Counselling Cell</div>
+        <div id="foo35">Social Responsibility</div>
+        <div id="foo35">Akal Incubation Centre AIC</div>
+    
+        <div id="foo14">Useful Links</div>
+        <div id="foo36">Kalgidhar Society</div>
+        <div id="foo36">University Grants Commission</div>
+        <div id="foo36">Council of Scientific & Industrial Research</div>
+        <div id="foo36">Department of Science & Technology</div>
+        <div id="foo36">Science & Engineering Research Board</div>
+        <div id="foo36">Bhabha Atomic Research Centre</div>
+        <div id="foo36">Tata Institute of Fundamental Research</div>
+        <div id="foo36">Indian Council of Social Science Research</div>
+        <div id="foo36">National Programme on Technology Enhanced Learning</div>
+        <div id="foo36">Blog archive</div>
+        <div id="foo36">Conference Archive</div>
+
+        <div id="foo15">Resources</div>
+        <div id="foo37">Downloads</div>
+        <div id="foo37">Announcements</div>
+
+        <div id="foo16">Policy</div>
+        <div id="foo38">Terms and Conditions</div>
+        <div id="foo38">Privacy Policy</div>
+        <div id="last1"><img id="last2" src="7.png">
+        <div id="last3">Copyright All Right Reserved 2023, Akal University.</div>
+</body>
+
+</html>
